@@ -2,6 +2,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.routers import prediction, recommendation, explainability
 
+import utils.transport
+import utils.session
 app = FastAPI(title="HealthHub+ AI Service", version="1.0.0")
 
 # CORS setup
